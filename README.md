@@ -56,6 +56,8 @@ Every .cpp file starts with a header:
 | 128 | Longest Consecutive Sequence | Set; start a run only where x-1 is absent | O(n³) time, O(1) space | O(n) time, O(n) space | [code](arrays-hashing/0128-longest-consecutive-sequence.cpp) |
 | 73 | Set Matrix Zeroes | Use first row and column as in-place markers; handle both separately | O(m*n) time, O(m+n) space | O(m*n) time, O(1) extra space | [code](arrays-hashing/0073-set-matrix-zeroes.cpp) |
 | 36 | Valid Sudoku | Three boolean tracking arrays for rows, columns and 3×3 boxes | Check rows, columns and boxes separately | O(1) time, O(1) space | [code](arrays-hashing/0036-valid-sudoku.cpp) |
+| 217 | Contains Duplicate | Set of seen numbers; return true on a repeat | O(n²) time, O(1) space | O(n) time, O(n) space | [code](arrays-hashing/0217-contains-duplicate.cpp) |
+| 387 | First Unique Character in a String | Count letters in pass 1; first index with count 1 in pass 2 | O(n²) time, O(1) space | O(n) time, O(1) space | [code](arrays-hashing/0387-first-unique-character-in-a-string.cpp) |
 
 ### 2. Prefix Sum
 

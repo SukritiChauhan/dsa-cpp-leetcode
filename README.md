@@ -162,3 +162,4 @@ g++ -std=c++17 0001-two-sum.cpp -o out && ./out
 
 C++ solutions to LeetCode problems, organized by pattern, with approach and time/space complexity notes.
 Last practice: 2026-12-14
+Revised: arrays, strings, stack basics

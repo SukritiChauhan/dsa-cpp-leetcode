@@ -58,6 +58,8 @@ Every .cpp file starts with a header:
 | 36 | Valid Sudoku | Three boolean tracking arrays for rows, columns and 3×3 boxes | Check rows, columns and boxes separately | O(1) time, O(1) space | [code](arrays-hashing/0036-valid-sudoku.cpp) |
 | 217 | Contains Duplicate | Set of seen numbers; return true on a repeat | O(n²) time, O(1) space | O(n) time, O(n) space | [code](arrays-hashing/0217-contains-duplicate.cpp) |
 | 387 | First Unique Character in a String | Count letters in pass 1; first index with count 1 in pass 2 | O(n²) time, O(1) space | O(n) time, O(1) space | [code](arrays-hashing/0387-first-unique-character-in-a-string.cpp) |
+| 242 | Valid Anagram | Count letters of s up, letters of t down; all zeros means anagram | O(n log n) time (sort both) | O(n) time, O(1) space | [code](arrays-hashing/0242-valid-anagram.cpp) |
+| 41 | First Missing Positive | Put all numbers in a set; answer is the first of 1..n+1 not in it | O(n²) time, O(1) space | O(n) time, O(n) space | [code](arrays-hashing/0041-first-missing-positive.cpp) |
 
 ### 2. Prefix Sum
 

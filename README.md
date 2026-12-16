@@ -60,6 +60,7 @@ Every .cpp file starts with a header:
 | 387 | First Unique Character in a String | Count letters in pass 1; first index with count 1 in pass 2 | O(n²) time, O(1) space | O(n) time, O(1) space | [code](arrays-hashing/0387-first-unique-character-in-a-string.cpp) |
 | 242 | Valid Anagram | Count letters of s up, letters of t down; all zeros means anagram | O(n log n) time (sort both) | O(n) time, O(1) space | [code](arrays-hashing/0242-valid-anagram.cpp) |
 | 41 | First Missing Positive | Put all numbers in a set; answer is the first of 1..n+1 not in it | O(n²) time, O(1) space | O(n) time, O(n) space | [code](arrays-hashing/0041-first-missing-positive.cpp) |
+| 118 | Pascal's Triangle | Each row starts and ends with 1; middle = two numbers above added | O(n·k) with nCr formula | O(n²) time, O(1) extra space | [code](arrays-hashing/0118-pascals-triangle.cpp) |
 
 ### 2. Prefix Sum
 

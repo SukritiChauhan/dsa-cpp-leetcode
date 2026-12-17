@@ -78,6 +78,8 @@ Every .cpp file starts with a header:
 | 3 | Longest Substring Without Repeating Characters | Map of last index; left = max(left, last + 1) | O(n²) time, O(min(n, alphabet)) space | O(n) time, O(min(n, alphabet)) space | [code](sliding-window/0003-longest-substring-without-repeating-characters.cpp) |
 | 76 | Minimum Window Substring | Window + need-map + missing counter; shrink while valid | O(n²·m) time, O(m) space | O(n + m) time, O(alphabet) space | [code](sliding-window/0076-minimum-window-substring.cpp) |
 | 424 | Longest Repeating Character Replacement | Window is valid while length - maxCount <= k; remove the left letter when invalid | O(n²) time, O(1) space | O(n) time, O(1) space | [code](sliding-window/0424-longest-repeating-character-replacement.cpp) |
+| 713 | Subarray Product Less Than K | Shrink while product >= k; count valid subarrays using right - left + 1 | O(n²) time, O(1) space | O(n) time, O(1) space | [code](sliding-window/0713-subarray-product-less-than-k.cpp) |
+
 
 ### 4. Two Pointers
 

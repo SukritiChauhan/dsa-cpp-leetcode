@@ -4,7 +4,7 @@ C++ solutions to the NeetCode 150 problem list, grouped by NeetCode's 18 categor
 the same order. Every solution documents the brute force and the optimal approach, with time and
 space complexity and the reasoning behind it.
 
-**Language:** C++17 | **List:** NeetCode 150 | **Categories:** 18 | **Solved in this repo:** 12 / 150
+**Language:** C++17 | **List:** NeetCode 150 | **Categories:** 18 | **Solved in this repo:** 13/ 150
 
 ---
 
@@ -60,8 +60,10 @@ Every `.cpp` file starts with a header:
 | 36 | Valid Sudoku | Three boolean tracking arrays for rows, columns and 3×3 boxes | Check rows, columns and boxes separately | O(1) time, O(1) space | [code](arrays-hashing/0036-valid-sudoku.cpp) |
 | 128 | Longest Consecutive Sequence | Set; start a run only where x-1 is absent | O(n³) time, O(1) space | O(n) time, O(n) space | [code](arrays-hashing/0128-longest-consecutive-sequence.cpp) |
 
-### 2. Two Pointers (0 / 5)
-_Upcoming._
+### 2. Two Pointers (1 / 5)
+| # | Problem | Key idea | Brute Force | Optimal | Code |
+|---|---------|----------|-------------|---------|------|
+| 167 | Two Sum II - Input Array Is Sorted | Pointers at both ends of the sorted array; sum too small moves left up, too big moves right down | O(n²) time, O(1) space | O(n) time, O(1) space | [code](two-pointers/0167-two-sum-ii-input-array-is-sorted.cpp) |
 
 ### 3. Sliding Window (3 / 6)
 | # | Problem | Key idea | Brute Force | Optimal | Code |
@@ -136,7 +138,7 @@ Files are named `<4-digit problem number>-<title>.cpp`, for example `0003-longes
 
 ## Roadmap
 - [ ] 1. Arrays and hashing (in progress)
-- [ ] 2. Two pointers
+- [ ] 2. Two pointers (in progress)
 - [ ] 3. Sliding window
 - [ ] 4. Binary search
 - [ ] 5. Linked list

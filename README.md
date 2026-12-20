@@ -4,7 +4,7 @@ C++ solutions to the NeetCode 150 problem list, grouped by NeetCode's 18 categor
 the same order. Every solution documents the brute force and the optimal approach, with time and
 space complexity and the reasoning behind it.
 
-**Language:** C++17 | **List:** NeetCode 150 | **Categories:** 18 | **Solved in this repo:** 13/ 150
+**Language:** C++17 | **List:** NeetCode 150 | **Categories:** 18 | **Solved in this repo:** 14/ 150
 
 ---
 
@@ -72,10 +72,11 @@ Every `.cpp` file starts with a header:
 | 424 | Longest Repeating Character Replacement | Window is valid while length - maxCount <= k; remove the left letter when invalid | O(n²) time, O(1) space | O(n) time, O(1) space | [code](sliding-window/0424-longest-repeating-character-replacement.cpp) |
 | 76 | Minimum Window Substring | Window + need-map + missing counter; shrink while valid | O(n²·m) time, O(m) space | O(n + m) time, O(alphabet) space | [code](sliding-window/0076-minimum-window-substring.cpp) |
 
-### 4. Binary Search (1 / 7)
+### 4. Binary Search (2/ 7)
 | # | Problem | Key idea | Brute Force | Optimal | Code |
 |---|---------|----------|-------------|---------|------|
 | 74 | Search a 2D Matrix | Binary search on the flattened matrix; row = mid / n, col = mid % n | O(m·n) time, O(1) space | O(log(m·n)) time, O(1) space | [code](binary-search/0074-search-a-2d-matrix.cpp) |
+| 4 | Median of Two Sorted Arrays | Binary search on how many items the smaller array puts in the left half; valid cut when l1 <= r2 and l2 <= r1 | O(m+n) time, O(m+n) space (merge) | O(log(min(m,n))) time, O(1) space | [code](binary-search/0004-median-of-two-sorted-arrays.cpp) |
 
 ### 5. Linked List (0 / 11)
 _Upcoming._
